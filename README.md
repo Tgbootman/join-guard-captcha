@@ -44,7 +44,7 @@ A Telegram group human-verification bot on Workers with your own database (free 
 
 ## 不想自己部署？直接用现成的 @youhumanbot
 
-同样的验证功能有现成 bot，不用注册 Cloudflare、不用部署：把 [@youhumanbot](https://t.me/youhumanbot) 加进群设为管理员即可用。
+同样的验证功能有现成 bot，不用注册账号、不用部署：把 [@youhumanbot](https://t.me/youhumanbot) 加进群设为管理员即可用。
 
 👉 一键加群：https://t.me/youhumanbot?startgroup&admin=restrict_members+delete_messages+invite_users
 
@@ -55,7 +55,7 @@ A Telegram group human-verification bot on Workers with your own database (free 
 | 免费 | 0 | 一道数学题验证，长期可用，含开关、面板、语言切换 |
 | 进阶验证 | 100 星星（Stars）一次付清，按群终身 | 表情题、严格模式（两题+新人24小时限制）、自定义题、验证数据、未通过名单、清理记录；一个管理员付，全群用，不过期 |
 | 分身 bot | 在进阶基础上 +50 星星 / 30 天 | 用你自己的 bot 运营：收费进群、卡密/链接/文件自动发货；买家星星直接进你自己 bot 的余额 |
-| 完全自部署 | 500 星星买断（独立产品） | 整套部署到你自己的 Cloudflare，数据和 bot 完全归你，可自行更换 bot API token 和 Cloudflare token |
+| 完全自部署 | 500 星星买断（独立产品） | 整套部署到你自己的 Workers 和数据库，数据和 bot 完全归你，可自行更换 bot API token 和部署 token |
 
 退款：付款后 7 天无理由退款（一个账号对该 bot 限一次）；重复扣款、付了没开通为例外，补开通或退款，不占无理由额度。
 
