@@ -1,4 +1,4 @@
-# 入群验证 · Join Guard
+# Telegram 群人机验证 bot · Join Guard
 
 [中文](#中文) · [English](#english)
 
@@ -69,7 +69,7 @@ Telegram 群人机验证 bot，跑在 Workers + 自建数据库上。新成员�
 
 ## English
 
-A Telegram group human-verification bot running on Workers with your own database. New members answer a multiple-choice question before they can post; in join-request groups the question is sent in DM and applicants are approved automatically on a correct answer. Fully open source under the MIT license.
+Telegram Group Human Verification Bot · Join Guard — a Telegram group human-verification bot running on Workers with your own database. New members answer a multiple-choice question before they can post; in join-request groups the question is sent in DM and applicants are approved automatically on a correct answer. Fully open source under the MIT license.
 
 ### Features
 

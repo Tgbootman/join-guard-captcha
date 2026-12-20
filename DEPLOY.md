@@ -4,7 +4,7 @@
 
 ## 中文
 
-把 Join Guard 部署到自己的 Workers、自建数据库。整个过程大约 10 分钟。
+把 Telegram 群人机验证 bot · Join Guard 部署到自己的 Workers、自建数据库。整个过程大约 10 分钟。
 
 ### 1. 在 BotFather 建 bot
 
@@ -65,7 +65,7 @@ curl "https://api.telegram.org/bot<BOT_TOKEN>/setWebhook" \
 
 ## English
 
-Deploy Join Guard to your own Workers with your own database. The whole process takes about 10 minutes.
+Deploy Telegram Group Human Verification Bot · Join Guard to your own Workers with your own database. The whole process takes about 10 minutes.
 
 ### 1. Create a bot with BotFather
 
