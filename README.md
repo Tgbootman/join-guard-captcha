@@ -56,10 +56,19 @@ Telegram 群人机验证 bot，跑在 Workers + 自建数据库上。新成员�
 | --- | --- | --- |
 | 免费 | 0 | 一道数学题验证，长期可用，含开关、面板、语言切换 |
 | 进阶验证 | 100 星星（Stars）一次付清，按群终身 | 表情题、严格模式（两题+新人24小时限制）、自定义题、验证数据、未通过名单、清理记录；一个管理员付，全群用，不过期 |
-| 分身 bot | 在进阶基础上 +50 星星 / 30 天 | 用你自己的 bot 运营：收费进群、卡密/链接/文件自动发货；买家星星直接进你自己 bot 的余额 |
+| 分身 bot | 在进阶基础上 +50 星星 / 30 天 | 用你自己的 bot 运营：收费进群、卡密/链接/文件自动发货；买家星星直接进你自己 bot 的余额，我们不经手、不托管 |
 | 完全自部署 | 500 星星买断（独立产品） | 整套部署到你自己的 Workers 和数据库，数据和 bot 完全归你，可自行更换 bot API token 和部署 token |
 
+**分身 bot 的支付方式可以自定义**：默认使用 Telegram Stars，买家付的星星直接进你自己 bot 的余额，我们不经手、不托管；你也可以自行开启支付宝/微信收款码并填写付款说明（默认关闭），买家付款后由你人工确认，再放行进群或发货。
+
 退款：付款后 7 天无理由退款（一个账号对该 bot 限一次）；重复扣款、付了没开通为例外，补开通或退款，不占无理由额度。
+
+#### Telegram 风险说明
+
+- 运营须遵守 Telegram 服务条款与 Bot 平台规则。违规行为（垃圾信息、违禁内容或商品、欺诈等）可能导致 bot 被限制或封禁、群被处置，责任在运营者本人。
+- 按 Telegram 平台规则，数字商品和服务在 Telegram 内应使用 Stars 支付。自行开启支付宝/微信等外部收款可能违反平台规则，存在 bot 被限制、账号受影响的风险；是否开启由卖家自行决定并自担风险。人工确认的到账与纠纷（假付款截图、退款争议等）由卖家自行核对处理，我们不担保到账。
+- Stars 余额的提现受 Telegram/Fragment 规则约束（如身份验证、提现门槛、到账时间），相关规则可能变化。我们不经手你的星星，也无法替你提现或保证提现成功。
+- 平台政策、接口和收费规则可能调整，功能可用性会随之变化。重要数据请自行备份（自部署版的数据在你自己的数据库里）。
 
 ### 致谢
 
@@ -121,10 +130,19 @@ The same verification features are available as a hosted bot — no account regi
 | --- | --- | --- |
 | Free | 0 | One math-question verification, available long-term, with on/off, panel and language switching |
 | Advanced verification | 100 Stars one-time, per group, for life | Emoji questions, strict mode (two questions + 24h new-member limits), custom question, verification data, failed list, clear records; one admin pays, the whole group benefits, no expiry |
-| Clone bot | +50 Stars / 30 days on top of Advanced | Run your own bot: paid group entry, automatic card-code/link/file delivery; buyers' Stars go straight into your own bot's balance |
+| Clone bot | +50 Stars / 30 days on top of Advanced | Run your own bot: paid group entry, automatic card-code/link/file delivery; buyers' Stars go straight into your own bot's balance — we never touch or custody them |
 | Full self-deploy | 500 Stars buyout (standalone product) | The whole stack deployed to your own Workers and database; the data and the bot are entirely yours, and you can rotate the bot API token and the deployment token yourself |
 
+**Clone-bot payment methods are customizable**: Telegram Stars by default, with buyers' Stars going straight into your own bot's balance — we never touch or custody them. You can also enable your own Alipay/WeChat payment QR code with payment instructions (off by default); after a buyer pays, you confirm manually before granting group entry or delivering goods.
+
 Refunds: 7-day no-questions refund after payment (once per account for that bot); duplicate charges or paid-but-not-activated are exceptions — activated or refunded without using the no-questions quota.
+
+#### Telegram risks
+
+- Operating a bot must comply with Telegram's Terms of Service and Bot platform rules. Violations (spam, prohibited content or goods, fraud, etc.) may lead to the bot being restricted or banned and groups being taken down; responsibility rests with the operator.
+- Under Telegram's platform rules, digital goods and services inside Telegram should be paid for with Stars. Enabling external payment methods such as Alipay/WeChat may violate platform rules and risks the bot being restricted and your account being affected; whether to enable them is the seller's own decision, at the seller's own risk. Manually confirmed receipts and disputes (fake payment screenshots, refund disputes, etc.) are for the seller to verify and handle; we do not guarantee receipt of funds.
+- Withdrawing a Stars balance is subject to Telegram/Fragment rules (such as identity verification, withdrawal thresholds and payout timing), and those rules may change. We never touch your Stars and cannot withdraw them for you or guarantee a successful withdrawal.
+- Platform policies, APIs and payment rules may change, and feature availability will change with them. Back up important data yourself (with the self-deploy version, your data lives in your own database).
 
 ### Acknowledgements
 
