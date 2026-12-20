@@ -1,8 +1,8 @@
 # 入群验证 · Join Guard
 
-Telegram 群人机验证 bot，跑在 Cloudflare Workers + D1 上（免费额度够用，不需要服务器）。新成员入群先答一道选择题，答对才能发言；申请入群的群在私聊里出题，答对自动批准。全部功能开源免费，MIT 许可证。
+Telegram 群人机验证 bot，跑在 Workers + 自建数据库上（免费额度够用，不需要服务器）。新成员入群先答一道选择题，答对才能发言；申请入群的群在私聊里出题，答对自动批准。全部功能开源免费，MIT 许可证。
 
-A Telegram group human-verification bot on Cloudflare Workers + D1 (free tier is enough, no server). New members answer a multiple-choice question before posting; join-request groups get the question in DM and are approved on pass. Fully open source under MIT.
+A Telegram group human-verification bot on Workers with your own database (free tier is enough, no server). New members answer a multiple-choice question before posting; join-request groups get the question in DM and are approved on pass. Fully open source under MIT.
 
 ## 功能
 
@@ -21,13 +21,9 @@ A Telegram group human-verification bot on Cloudflare Workers + D1 (free tier is
 大步骤（详细版见 [DEPLOY.md](DEPLOY.md)）：
 
 1. 在 [@BotFather](https://t.me/BotFather) 建一个 bot，拿到 bot token。**token 不要发给任何人、不要截图分享。**
-2. 把本仓库部署到你自己的 Cloudflare Workers（可用仓库根目录的 `wrangler.toml`，或点下面的 Deploy 按钮）：
-
-   [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Tgbootman/join-guard-captcha)
-
-3. 自建一个 D1 数据库绑定到 Worker（绑定名 `DB`），执行仓库里的建表 SQL：[migrations/0001_init.sql](migrations/0001_init.sql)（Worker 首次请求也会自动建表，手动执行一遍更清楚）。
-4. 给 Worker 设置两个 secret：`BOT_TOKEN`（BotFather 给的 token）和 `WEBHOOK_SECRET`（自己编一串随机字符）。
-5. 设置 webhook，把 `<你的Worker地址>`、`<BOT_TOKEN>`、`<WEBHOOK_SECRET>` 换成你自己的：
+2. 把本仓库部署到自己的 Workers，自建数据库（绑定名 `DB`），执行仓库里的建表 SQL：[migrations/0001_init.sql](migrations/0001_init.sql)（Worker 首次请求也会自动建表，手动执行一遍更清楚）。
+3. 给 Worker 设置两个 secret：`BOT_TOKEN`（BotFather 给的 token）和 `WEBHOOK_SECRET`（自己编一串随机字符）。
+4. 设置 webhook，把 `<你的Worker地址>`、`<BOT_TOKEN>`、`<WEBHOOK_SECRET>` 换成你自己的：
 
    ```bash
    curl "https://api.telegram.org/bot<BOT_TOKEN>/setWebhook" \
@@ -36,8 +32,8 @@ A Telegram group human-verification bot on Cloudflare Workers + D1 (free tier is
      -d 'allowed_updates=["message","callback_query","chat_member","my_chat_member","chat_join_request"]'
    ```
 
-6. 把 bot 拉进群并设为管理员，给齐三个权限：**限制成员、删除消息、邀请用户**。
-7. 私聊 bot，点「我的群组」选群，确认验证开着，按需要选题型/严格模式。
+5. 把 bot 拉进群并设为管理员，给齐三个权限：**限制成员、删除消息、邀请用户**。
+6. 私聊 bot，点「我的群组」选群，确认验证开着，按需要选题型/严格模式。
 
 ## 使用方法
 
@@ -65,11 +61,11 @@ A Telegram group human-verification bot on Cloudflare Workers + D1 (free tier is
 
 ## English summary
 
-Join Guard is a Telegram group verification bot (Cloudflare Workers + D1, MIT). Math / emoji / custom questions, strict mode (two questions + 24h new-member media limits), open and join-request groups, all-button DM admin panel, Chinese/English UI, stats and failed list. See [DEPLOY.md](DEPLOY.md) for deployment. Don't want to self-host? Use the hosted [@youhumanbot](https://t.me/youhumanbot): free math verification; advanced verification 100 Stars one-time per group for life; clone bot (your own bot, paid entry, card-code/link/file auto-delivery) +50 Stars/30 days on top of advanced; full self-deploy buyout 500 Stars. 7-day no-questions refund, once per account for that bot; duplicate charges or paid-but-not-activated are exceptions.
+Join Guard is a Telegram group verification bot (Workers with your own database, MIT). Math / emoji / custom questions, strict mode (two questions + 24h new-member media limits), open and join-request groups, all-button DM admin panel, Chinese/English UI, stats and failed list. See [DEPLOY.md](DEPLOY.md) for deployment. Don't want to self-host? Use the hosted [@youhumanbot](https://t.me/youhumanbot): free math verification; advanced verification 100 Stars one-time per group for life; clone bot (your own bot, paid entry, card-code/link/file auto-delivery) +50 Stars/30 days on top of advanced; full self-deploy buyout 500 Stars. 7-day no-questions refund, once per account for that bot; duplicate charges or paid-but-not-activated are exceptions.
 
 ## 致谢
 
-入群出题、限时、失败暂时移出的流程参考了 [VDS13/telegram-captcha](https://github.com/VDS13/telegram-captcha)（MIT）的思路；本仓库代码为 webhook + D1 的独立实现，未复制其源码。
+入群出题、限时、失败暂时移出的流程参考了 [VDS13/telegram-captcha](https://github.com/VDS13/telegram-captcha)（MIT）的思路；本仓库代码为 webhook + 自建数据库的独立实现，未复制其源码。
 
 ## License
 
