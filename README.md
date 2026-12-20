@@ -55,7 +55,7 @@ Telegram 群人机验证 bot，跑在 Workers + 自建数据库上。新成员�
 | 档位 | 价格 | 内容 |
 | --- | --- | --- |
 | 免费 | 0 | 一道数学题验证，长期可用，含开关、面板、语言切换 |
-| 进阶验证 | 100 星星（Stars）一次付清，按群终身 | 表情题、严格模式（两题+新人24小时限制）、自定义题、验证数据、未通过名单、清理记录；一个管理员付，全群用，不过期 |
+| 进阶验证 | 100 星星（Stars）一次付清、按群开通，长期陪伴——只要 bot 还在运营，这个群就一直能用 | 表情题、严格模式（两题+新人24小时限制）、自定义题、验证数据、未通过名单、清理记录；一个管理员付，全群用 |
 | 分身 bot | 在进阶基础上 +50 星星 / 30 天 | 用你自己的 bot 运营：收费进群、卡密/链接/文件自动发货；买家星星直接进你自己 bot 的余额，我们不经手、不托管 |
 | 完全自部署 | 500 星星买断（独立产品） | 整套部署到你自己的 Workers 和数据库，数据和 bot 完全归你，可自行更换 bot API token 和部署 token |
 
@@ -129,7 +129,7 @@ The same verification features are available as a hosted bot — no account regi
 | Tier | Price | Includes |
 | --- | --- | --- |
 | Free | 0 | One math-question verification, available long-term, with on/off, panel and language switching |
-| Advanced verification | 100 Stars one-time, per group, for life | Emoji questions, strict mode (two questions + 24h new-member limits), custom question, verification data, failed list, clear records; one admin pays, the whole group benefits, no expiry |
+| Advanced verification | 100 Stars one-time unlock for the group, yours for as long as the bot is running | Emoji questions, strict mode (two questions + 24h new-member limits), custom question, verification data, failed list, clear records; one admin pays, the whole group benefits |
 | Clone bot | +50 Stars / 30 days on top of Advanced | Run your own bot: paid group entry, automatic card-code/link/file delivery; buyers' Stars go straight into your own bot's balance — we never touch or custody them |
 | Full self-deploy | 500 Stars buyout (standalone product) | The whole stack deployed to your own Workers and database; the data and the bot are entirely yours, and you can rotate the bot API token and the deployment token yourself |
 
