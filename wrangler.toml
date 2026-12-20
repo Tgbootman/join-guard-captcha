@@ -1,0 +1,23 @@
+# Join Guard — Cloudflare Workers configuration template.
+# Replace the D1 database_id with your own database id before deploying.
+# Never commit real tokens here; BOT_TOKEN and WEBHOOK_SECRET are secrets
+# (see DEPLOY.md).
+
+name = "join-guard-captcha"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+# Optional plain-text variables:
+# [vars]
+# BOT_USERNAME = "your_bot_username"   # enables the one-tap "Add to group" button
+# DEFAULT_LANGUAGE = "zh"              # "zh" or "en"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "join-guard-captcha"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# Expires unanswered verification questions.
+[triggers]
+crons = ["* * * * *"]
